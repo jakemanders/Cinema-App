@@ -1,0 +1,2 @@
+# No external pip dependencies required.
+# Uses Python standard library Tkinter for the desktop GUI.
